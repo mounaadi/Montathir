@@ -1,0 +1,49 @@
+{
+  "source": "Wikipedia",
+  "generated_from": [
+    "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "https://en.wikipedia.org/wiki/English_language",
+    "https://en.wikipedia.org/wiki/French_language",
+    "https://en.wikipedia.org/wiki/Arabic",
+    "https://en.wikipedia.org/wiki/Pashto_language",
+    "https://en.wikipedia.org/wiki/Kabyle_language",
+    "https://en.wikipedia.org/wiki/Chinese_language",
+    "https://en.wikipedia.org/wiki/Japanese_language",
+    "https://en.wikipedia.org/wiki/Maldivian_language"
+  ],
+  "generated_at": "2026-05-03",
+  "locales": {
+    "en": {
+      "estimatedSpeakerMillions": 1457.0,
+      "digitalCorpusScore": 7000000
+    },
+    "fr": {
+      "estimatedSpeakerMillions": 396.0,
+      "digitalCorpusScore": 2000000
+    },
+    "ar": {
+      "estimatedSpeakerMillions": 380.0,
+      "digitalCorpusScore": 1000000
+    },
+    "ps": {
+      "estimatedSpeakerMillions": 4.0,
+      "digitalCorpusScore": 6041
+    },
+    "kab": {
+      "estimatedSpeakerMillions": 5.5,
+      "digitalCorpusScore": 7066
+    },
+    "zh": {
+      "estimatedSpeakerMillions": 1380.0,
+      "digitalCorpusScore": 1400000
+    },
+    "ja": {
+      "estimatedSpeakerMillions": 125.0,
+      "digitalCorpusScore": 1400000
+    },
+    "dv": {
+      "estimatedSpeakerMillions": 0.34,
+      "digitalCorpusScore": 3000
+    }
+  }
+}

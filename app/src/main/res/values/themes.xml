@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Theme.Montathir: explicit windowBackground prevents the system
+      decor from briefly painting through as black during any decor
+      reflow — including the one that fires on `onConfigurationChanged`
+      after a per-app locale write. Without this, the framework default
+      can show through as black for one frame on the very first locale
+      tap from a fresh install (cold path), which reads as a "black
+      flash" on the screen even though the Compose tree is unchanged.
+      Setting it to `colorBackground` matches whatever the Material
+      surface ends up being so the brief paint-through is invisible.
+    -->
+    <style name="Theme.Montathir" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">?android:attr/colorBackground</item>
+    </style>
+    <style name="Theme.Montathir.Alarm" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@android:color/holo_red_dark</item>
+    </style>
+</resources>

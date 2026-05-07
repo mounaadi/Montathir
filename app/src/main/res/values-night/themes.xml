@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Dark-mode override for Theme.Montathir. Picks the framework's
+      dark Material theme so any decor reflow paints a dark surface
+      instead of the light default. The Compose-side `MontathirTheme`
+      composable handles the OLED override (pure black surfaces for
+      AMOLED panels) — that toggle lives in user Settings and only
+      affects Compose-painted surfaces; the system decoration follows
+      this theme. Pure-black `windowBackground` matches both Material
+      dark and OLED so any brief paint-through is invisible in either.
+    -->
+    <style name="Theme.Montathir" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

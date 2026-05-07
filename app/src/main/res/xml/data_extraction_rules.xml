@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Montathir-alarm holds an HMAC shared key. We do NOT want it backed up
+  via Android's auto-backup or device-transfer mechanisms — operators
+  should re-pair on a new device.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="Montathir-alarm-settings.xml" />
+        <exclude domain="sharedpref" path="Montathir-nonce-cache.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="Montathir-alarm-settings.xml" />
+        <exclude domain="sharedpref" path="Montathir-nonce-cache.xml" />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,30 @@
+# F-Droid metadata for repo-side reproducible build.
+# This file lives in the project root and is read by F-Droid's
+# build pipeline when the operator submits the package via
+# https://gitlab.com/fdroid/fdroiddata.
+
+Categories:
+  - Security
+
+License: AGPL-3.0-or-later
+
+AuthorName: The Montathir project
+AuthorEmail: maintainer@example
+SourceCode: https://github.com/Montathir-io/Montathir-android
+IssueTracker: https://github.com/Montathir-io/Montathir-android/issues
+
+AutoName: Montathir Alarm
+
+# Build the project from a tag matching v1.0.0.
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1

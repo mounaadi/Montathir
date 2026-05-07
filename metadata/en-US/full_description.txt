@@ -1,0 +1,44 @@
+Montathir Alarm is the receiver app for the Montathir attention-event
+protocol (Montathir.event/v1). It validates inbound signed events from
+your own monitoring stack and rings a true OS-level alarm when
+something demands your immediate attention — security findings (CVEs
+in your dependencies, secret leaks, runtime IDS alerts), production
+outages (services down, error spikes, SLO violations), or anything
+else you've wired up to fire a Montathir event.
+
+Why install this instead of using ntfy's built-in notifications?
+
+* TRUE ALARM-CLOCK UX. When your monitoring sets trigger_alarm=true,
+  Montathir Alarm uses Android's USAGE_ALARM audio path — same channel
+  as your morning alarm clock. Sound loops until you tap snooze or
+  acknowledge. Bypasses Do Not Disturb. Fullscreen takeover even on
+  the lock screen.
+* SIGNAL-AGNOSTIC. Works with any signal source that emits
+  Montathir.event/v1 envelopes — not tied to one specific scanner or
+  monitoring stack. A small adapter for the F-Droid ntfy app is
+  bundled; UnifiedPush, MQTT, manual `adb broadcast` for testing all
+  work via the same canonical RING Intent.
+* HMAC-SIGNED. Every event is verified against a shared key paired
+  during setup. Forged events from anyone without the key are
+  silently dropped. Stored in EncryptedSharedPreferences (AES-256-GCM,
+  hardware-backed when available).
+* PER-CATEGORY CHANNELS. Non-alarm events (revenue milestones,
+  informational notifications) land in category-specific notification
+  channels you can configure independently in Android settings.
+* TINY ATTACK SURFACE. ~1500 lines of Kotlin total. No telemetry, no
+  crash reporting, no analytics. The receiver makes exactly one kind
+  of outbound network request: HTTPS POSTs to the action URLs you
+  taped on (Snooze, Acknowledge), back to your own monitoring server.
+* FULLY FOSS. AGPL-3.0+. Reproducible builds via F-Droid CI.
+
+Setup:
+
+1. Install Montathir Alarm.
+2. On your monitoring server, mint a pairing key
+   (`Montathir init` or `Montathir-cve init` from the Montathir-protocol /
+   Montathir-cve projects).
+3. Paste the pairing payload into Montathir Alarm's Settings.
+4. Verify with `Montathir test` from the server.
+
+For documentation, the protocol spec, and signal-source examples:
+https://github.com/Montathir-io/Montathir

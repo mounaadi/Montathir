@@ -1,0 +1,1 @@
+True alarm-clock receiver for security and outage events.

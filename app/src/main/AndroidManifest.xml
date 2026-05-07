@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- INTERNET — POST snooze/ack callbacks back to Montathir-protocol's
+         configured webhook URLs.
+         POST_NOTIFICATIONS — Android 13+ runtime permission for showing
+         notifications (we display a foreground-service notification + the
+         alarm popup).
+         WAKE_LOCK — keep CPU on while the alarm rings.
+         ACCESS_NETWORK_STATE — read active transport type so the
+         jurisdiction gate can treat public-IP country as weaker when
+         Android reports a VPN transport. Normal permission; no
+         runtime prompt.
+         USE_FULL_SCREEN_INTENT — the alarm pops over the lock screen.
+         SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM — would be needed if we
+         used AlarmManager.setExactAndAllowWhileIdle(); we don't (we ring
+         immediately on inbound broadcast), so we omit these.
+         FOREGROUND_SERVICE / FOREGROUND_SERVICE_MEDIA_PLAYBACK — required
+         on API 28+ for the AlarmService that loops the alarm sound. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <!-- Direct-HTTP ntfy subscriber maintains a long-lived TLS 1.3
+         connection to the operator's push relay. Declared as
+         dataSync so Android allows it to live across Doze / App
+         Standby; the alarm itself still rings on the mediaPlayback
+         service's USAGE_ALARM channel. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- CAMERA is used ONLY for the QR-pair scanner. The scanner exits
+         as soon as a single QR is decoded; CameraX is shut down, no
+         frames are persisted, logged, or transmitted off-device. The
+         camera feature is declared optional so phones without one can
+         still install and use the JSON-paste pairing path. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Montathir"
+        android:localeConfig="@xml/locales_config"
+        tools:targetApi="34">
+
+        <!-- Settings activity (also the launcher / setup entry point).
+             On launch, redirects to WelcomeActivity if the user has not
+             yet declared a license. -->
+        <!--
+             configChanges note: every activity below declares
+             "locale|layoutDirection" so a per-app locale change
+             (LocaleManager.setApplicationLocales) does NOT recreate
+             the activity. The Compose tree handles the locale swap
+             itself via `LocalizedApp` for an immediate in-place
+             resource-context swap; without configChanges the activity would
+             cut to black during recreation, which is jarring.
+        -->
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:configChanges="locale|layoutDirection">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- WelcomeActivity — license-selection picker shown on first
+             launch and re-openable from Settings. -->
+        <activity
+            android:name=".ui.WelcomeActivity"
+            android:exported="false"
+            android:configChanges="locale|layoutDirection"
+            android:label="@string/welcome_activity_title" />
+
+        <!-- QrScannerActivity — camera preview + ZXing decoder for the
+             pairing flow. Returns the decoded text via setResult. -->
+        <activity
+            android:name=".ui.QrScannerActivity"
+            android:exported="false"
+            android:configChanges="locale|layoutDirection"
+            android:label="@string/qr_scanner_activity_title"
+            android:screenOrientation="portrait" />
+
+        <!-- AlarmActivity — fullscreen, shown over lock screen on RING. -->
+        <activity
+            android:name=".ui.AlarmActivity"
+            android:exported="false"
+            android:showOnLockScreen="true"
+            android:turnScreenOn="true"
+            android:showWhenLocked="true"
+            android:launchMode="singleTask"
+            android:excludeFromRecents="true"
+            android:configChanges="locale|layoutDirection"
+            android:theme="@style/Theme.Montathir.Alarm" />
+
+        <!-- AlarmService — foreground service that loops alarm.ogg
+             with USAGE_ALARM. -->
+        <service
+            android:name=".AlarmService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+        <!-- NtfyHttpSubscriber — long-lived foreground service that
+             subscribes directly to the operator's ntfy topic over
+             HTTPS without requiring the user to install a separate
+             ntfy app. dataSync foreground type so the connection
+             survives Doze + App Standby. -->
+        <service
+            android:name=".sources.NtfyHttpSubscriber"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <!-- Canonical RING receiver — the load-bearing interop point.
+             ANY signal source that has the shared HMAC key can fire
+             this Intent. The receiver validates the signature before
+             starting AlarmService. -->
+        <receiver
+            android:name=".RingReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.montathir.android.RING" />
+            </intent-filter>
+        </receiver>
+
+        <!-- ntfy source adapter: catches the broadcast that the
+             ntfy Android app fires (when the operator configures
+             actions=broadcast on their notifications) and re-broadcasts
+             it as a canonical RING Intent. -->
+        <receiver
+            android:name=".sources.NtfyBroadcastReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="io.heckel.ntfy.USER_ACTION" />
+            </intent-filter>
+        </receiver>
+
+        <!-- UnifiedPush source adapter: federated FOSS push standard.
+             Catches messages from any UnifiedPush distributor the user
+             has installed (Sunup, NextPush, ntfy with UP plug-in,
+             Conversations, etc.) and re-broadcasts as canonical RING.
+             Coexists with the ntfy adapter — both can be active at
+             once; RingReceiver's nonce-cache dedups any envelope that
+             arrives via both paths. The intent actions below are the
+             UnifiedPush v3 connector contract. -->
+        <receiver
+            android:name=".sources.MontathirUnifiedPushReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="org.unifiedpush.android.connector.MESSAGE" />
+                <action android:name="org.unifiedpush.android.connector.NEW_ENDPOINT" />
+                <action android:name="org.unifiedpush.android.connector.UNREGISTERED" />
+                <action android:name="org.unifiedpush.android.connector.REGISTRATION_FAILED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Re-arm alarm channel after device reboot. -->
+        <receiver
+            android:name=".BootCompletedReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,59 @@
+[versions]
+agp = "8.7.3"
+kotlin = "2.0.21"
+core-ktx = "1.13.1"
+lifecycle = "2.8.7"
+activity-compose = "1.9.3"
+compose-bom = "2024.10.01"
+junit = "4.13.2"
+robolectric = "4.13"
+mockito = "5.11.0"
+mockito-kotlin = "5.4.0"
+androidx-test-ext = "1.2.1"
+zxing = "3.5.3"
+# CameraX 1.4.x — Apache-2.0, AndroidX, no Google Play Services dep.
+# Used for the QR-pair camera preview + ImageAnalysis frames that
+# get fed to ZXing for decoding. Verified clean against
+# `:app:checkNoGoogleServices`: CameraX is `androidx.camera.*`, not
+# `com.google.android.gms.*`.
+camerax = "1.4.0"
+# UnifiedPush connector — the FOSS-aligned federated-push standard.
+# Apache-2.0, no Google Mobile Services dep. Lets the user pick any
+# UnifiedPush distributor (ntfy, NextPush, Sunup, Conversations, etc.)
+# and Montathir receives messages without binding to a specific
+# transport.
+unifiedpush = "3.0.0"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "core-ktx" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycle" }
+androidx-lifecycle-service = { group = "androidx.lifecycle", name = "lifecycle-service", version.ref = "lifecycle" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activity-compose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "compose-bom" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-security-crypto = { group = "androidx.security", name = "security-crypto", version = "1.1.0-alpha06" }
+zxing-core = { group = "com.google.zxing", name = "core", version.ref = "zxing" }
+androidx-camera-core = { group = "androidx.camera", name = "camera-core", version.ref = "camerax" }
+androidx-camera-camera2 = { group = "androidx.camera", name = "camera-camera2", version.ref = "camerax" }
+androidx-camera-lifecycle = { group = "androidx.camera", name = "camera-lifecycle", version.ref = "camerax" }
+androidx-camera-view = { group = "androidx.camera", name = "camera-view", version.ref = "camerax" }
+unifiedpush-connector = { group = "org.unifiedpush.android", name = "connector", version.ref = "unifiedpush" }
+
+# Testing
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+robolectric = { group = "org.robolectric", name = "robolectric", version.ref = "robolectric" }
+mockito-core = { group = "org.mockito", name = "mockito-core", version.ref = "mockito" }
+mockito-kotlin = { group = "org.mockito.kotlin", name = "mockito-kotlin", version.ref = "mockito-kotlin" }
+androidx-test-ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "androidx-test-ext" }
+# Compose UI testing — runs under Robolectric so no device is needed
+# for picker/dialog rendering tests. Both come from compose-bom so no
+# version is needed here.
+androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

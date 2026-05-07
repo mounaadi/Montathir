@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Signal Desk</string>
+    <string name="welcome_activity_title">Choisir les conditions</string>
+    <string name="qr_scanner_activity_title">Lire le QR de configuration</string>
+    <string name="relay_security_channel_name">Avis d\'intégrité de boîte</string>
+    <string name="relay_security_channel_desc">Avertissements locaux lorsque la boîte reçoit des données que cet appareil ne peut pas authentifier.</string>
+    <string name="relay_security_notification_title">Données rejetées</string>
+    <string name="relay_security_notification_text">Un élément relais a échoué à la validation locale.</string>
+    <string name="relay_security_notification_big_text">Un élément relais n\'a pas pu être validé par cet appareil. Remplacez l\'adresse de boîte et fournissez un nouveau fichier de configuration.</string>
+    <string name="relay_security_status">Avertissement : données de boîte rejetées.</string>
+
+    <!-- ===== Écran Paramètres ===== -->
+    <string name="settings_paired_status">✓ Relié</string>
+    <string name="settings_label_format">Nom du poste : %1$s</string>
+    <string name="settings_label_none">(aucune)</string>
+    <string name="settings_push_url_format">Adresse de boîte : %1$s</string>
+    <string name="settings_unpair_button">Retirer le lien et les clés locales</string>
+    <string name="settings_unpaired">Lien retiré.</string>
+    <string name="settings_pair_intro">Chargez ce téléphone avec un QR de configuration ou un fichier de remise. Les deux chemins installent le même lot d\'accès ; utilisez celui que vous avez reçu.</string>
+    <string name="settings_pair_qr_ok">QR chargé ✓</string>
+    <string name="settings_pair_qr_failed_format">Échec du chargement QR : %1$s</string>
+    <string name="settings_pair_qr_cancelled">Lecteur QR fermé</string>
+    <string name="settings_pair_option1_title">Entrée caméra</string>
+    <string name="settings_pair_option1_body">À utiliser lorsque le code est affiché sur un autre écran. La caméra lit seulement le code ; aucune image n\'est conservée ni envoyée.</string>
+    <string name="settings_pair_scan_button">Lire le QR</string>
+    <string name="settings_or">  OU  </string>
+    <string name="settings_pair_option2_title">Entrée fichier</string>
+    <string name="settings_pair_option2_body">À utiliser avec un fichier de configuration local. Android l\'ouvre une seule fois via le sélecteur de documents ; le fichier importé n\'est pas copié dans l\'application.</string>
+    <string name="settings_pair_button">Ouvrir le fichier</string>
+    <string name="settings_paired_ok">Lien prêt ✓</string>
+    <string name="settings_pair_failed_format">Configuration échouée : %1$s</string>
+
+    <string name="settings_push_section_title">Chemin de livraison</string>
+    <string name="settings_push_section_intro">Choisissez la seule boîte que ce téléphone doit surveiller. Changer de chemin modifie seulement l\'arrivée des éléments ; le comportement de l\'alarme reste identique.</string>
+    <string name="settings_push_optionA_title">Boîte intégrée</string>
+    <string name="settings_push_optionA_body">Le téléphone garde son propre flux ntfy ouvert en arrière-plan. Aucune application compagnon n\'est nécessaire.</string>
+    <string name="settings_push_optionB_title">Fournisseur du téléphone</string>
+    <string name="settings_push_optionB_body">Utilisez un fournisseur UnifiedPush déjà installé sur ce téléphone. Il attribue une adresse d\'appareil à transmettre à l\'émetteur. Ce chemin évite Google Play Services et Firebase.</string>
+    <string name="settings_push_channel_blocked">Ce chemin de livraison n\'est pas disponible pour la région actuelle.</string>
+    <string name="settings_push_channel_retry_without_vpn">Désactivez les VPN ou les proxys, puis réessayez ce chemin.</string>
+    <string name="settings_push_attestation_hash_title">Preuve locale de région</string>
+    <string name="settings_push_attestation_hardware_format">Généré par Android Keystore avec un stockage de clé matériel : %1$s.</string>
+    <string name="settings_push_attestation_software_format">Généré par Android Keystore, mais cet appareil signale un stockage de clé logiciel : %1$s.</string>
+    <string name="settings_push_attestation_hmac_valid">HMAC vérifié localement.</string>
+    <string name="settings_push_attestation_hmac_invalid">La vérification HMAC a échoué.</string>
+    <string name="settings_push_attestation_unavailable">Cet appareil n\'a pas renvoyé de HMAC d\'attestation juridictionnelle.</string>
+    <string name="settings_push_verified_title">✓ Contrôle réussi</string>
+    <string name="settings_push_verified_body">L\'élément de test est revenu par le fournisseur sélectionné.</string>
+    <string name="settings_push_verifying_title">Contrôle...</string>
+    <string name="settings_push_verifying_body">Un élément de test a été envoyé. En attente de retour sur ce téléphone.</string>
+    <string name="settings_push_unverified_title">Non contrôlé</string>
+    <string name="settings_push_unverified_body">L\'adresse existe, mais ce téléphone n\'a pas encore vu de test retour. Essayez Contrôler encore ou choisissez un autre fournisseur.</string>
+    <string name="settings_push_distributor_format">Fournisseur : %1$s</string>
+    <string name="settings_push_endpoint_label">Adresse d\'appareil à partager :</string>
+    <string name="settings_push_copy_url">Copier l\'adresse</string>
+    <string name="settings_push_clipboard_label">Adresse d\'appareil</string>
+    <string name="settings_push_url_copied">Adresse d\'appareil copiée.</string>
+    <string name="settings_push_retest">Contrôler encore</string>
+    <string name="settings_push_retest_fired">Contrôle envoyé. Surveillez cette carte pour le résultat.</string>
+    <string name="settings_push_change">Basculer</string>
+    <string name="settings_push_unregister">Oublier</string>
+    <string name="settings_push_unregistered">Lien fournisseur retiré.</string>
+    <string name="settings_push_pick_distributor">Choisir un fournisseur</string>
+    <string name="settings_push_no_distributor">Aucun fournisseur UnifiedPush installé. Ajoutez Sunup, NextPush, ntfy avec prise en charge UP, ou un autre fournisseur.</string>
+    <string name="settings_push_registration_requested_format">Adresse demandée à %1$s. Elle devrait apparaître bientôt.</string>
+    <string name="settings_push_switching_format">Passage à %1$s. Une nouvelle adresse d\'appareil devrait apparaître bientôt.</string>
+
+    <string name="settings_notification_categories_title">Voies de notification système</string>
+    <string name="settings_notification_categories_body">Ouvrez les contrôles Android pour les voies sirène, disponibilité, sécurité, point de passage, note et repli.</string>
+    <string name="settings_notification_categories_open">Ouvrir les contrôles système</string>
+    <string name="settings_notification_categories_unavailable">Les réglages Android des notifications n\'ont pas pu être ouverts sur cet appareil.</string>
+    <string name="settings_internal_channels_title">Voies locales</string>
+    <string name="settings_internal_channels_body">Activez ou coupez les voies calmes. La voie sirène reste toujours ouverte pour les éléments urgents.</string>
+    <string name="settings_internal_channels_enabled_count_format">%1$d/%2$d voies ouvertes</string>
+    <string name="settings_internal_channels_search">Trouver des voies</string>
+    <string name="settings_internal_channels_dialog_title">Recherche de voie</string>
+    <string name="settings_internal_channels_search_label">Chercher par nom ou rôle</string>
+    <string name="settings_internal_channels_no_results">Aucune voie correspondante.</string>
+    <string name="settings_internal_channels_group_critical">Revue immédiate</string>
+    <string name="settings_internal_channels_group_updates">Flux courant</string>
+    <string name="settings_internal_channels_group_fallback">Non classé</string>
+    <string name="settings_internal_channels_alarm_required_title">Voie sirène</string>
+    <string name="settings_internal_channels_alarm_required_body">Toujours ouverte. Les éléments urgents sonnent et ouvrent l\'écran d\'alarme.</string>
+    <string name="settings_internal_channel_status_format">%1$s est maintenant %2$s.</string>
+    <string name="settings_internal_channel_on">activé</string>
+    <string name="settings_internal_channel_off">désactivé</string>
+    <string name="internal_channel_milestone_label">Points de passage</string>
+    <string name="internal_channel_outage_label">Disponibilité</string>
+    <string name="internal_channel_security_label">Garde-fou</string>
+    <string name="internal_channel_info_label">Notes</string>
+    <string name="internal_channel_other_label">Non classé</string>
+    <string name="internal_channel_outage_desc">Interruptions, indisponibilités et changements de joignabilité.</string>
+    <string name="internal_channel_security_desc">Avis d\'intégrité, d\'accès et de sûreté.</string>
+    <string name="internal_channel_info_desc">Notes d\'état à faible pression.</string>
+    <string name="internal_channel_other_desc">Éléments qui ne rentrent dans aucune autre voie.</string>
+
+    <string name="settings_hideonlock_title">Masquer les détails de l\'alarme sur l\'écran verrouillé</string>
+    <string name="settings_hideonlock_body">Lorsque ACTIVÉ, le sujet et le résumé sont masqués jusqu\'au déverrouillage. L\'alarme sonne quand même ; seul le texte descriptif est protégé. Les boutons d\'action (Acquitter / Reporter / personnalisés) exigent TOUJOURS un déverrouillage, indépendamment de ce réglage.</string>
+    <string name="settings_hideonlock_on_status">Détails d\'alarme masqués sur l\'écran verrouillé.</string>
+    <string name="settings_hideonlock_off_status">Détails d\'alarme visibles sur l\'écran verrouillé.</string>
+
+    <string name="settings_theme_title">Thème</string>
+    <string name="settings_theme_body">Choisissez l’apparence de l’application. OLED utilise des surfaces noir pur avec des accents cyber-noir très contrastés.</string>
+    <string name="settings_theme_light">Clair</string>
+    <string name="settings_theme_dark">Sombre</string>
+    <string name="settings_theme_oled">OLED</string>
+    <string name="settings_theme_updated_format">Thème changé en %1$s.</string>
+
+    <string name="settings_fullscreen_title">Prendre tout l\'écran même quand le téléphone est allumé</string>
+    <string name="settings_fullscreen_body">Activé, une alerte de niveau alarme ouvre immédiatement l\'écran d\'alarme complet, même pendant que vous utilisez le téléphone. Désactivé (par défaut), Android affiche une bannière en haut de l\'écran et n\'ouvre le plein écran que lorsque le téléphone est verrouillé. À activer pour les alertes médicales ou d\'astreinte que vous ne pouvez pas manquer.</string>
+    <string name="settings_fullscreen_on_status">Plein écran activé même quand le téléphone est allumé.</string>
+    <string name="settings_fullscreen_off_status">Bannière seulement quand le téléphone est allumé ; plein écran à l\'écran verrouillé.</string>
+
+    <string name="settings_alarm_sound_title">Sonnerie d\'alarme</string>
+    <string name="settings_alarm_sound_body">Joue lorsque l\'alarme sonne sur cet appareil. Choisi parmi les sonneries d\'alarme du système.</string>
+    <string name="settings_alarm_sound_current_format">Actuellement : %1$s</string>
+    <string name="settings_alarm_sound_change">Changer de sonnerie</string>
+    <string name="settings_alarm_sound_picker_title">Choisir une sonnerie d\'alarme</string>
+    <string name="settings_alarm_sound_updated">Sonnerie d\'alarme mise à jour.</string>
+    <string name="settings_alarm_sound_reset">Réinitialiser</string>
+    <string name="settings_alarm_sound_reverted">Sonnerie d\'alarme par défaut du système restaurée.</string>
+    <string name="settings_alarm_sound_default">Sonnerie d\'alarme par défaut du système</string>
+    <string name="settings_alarm_sound_unknown">Sonnerie d\'alarme inconnue</string>
+    <string name="settings_alarm_sound_custom">Sonnerie d\'alarme personnalisée</string>
+
+    <string name="settings_license_title">Licence</string>
+    <string name="settings_license_current_format">Déclarée : %1$s</string>
+    <string name="settings_license_none">(non déclarée)</string>
+    <string name="settings_license_declared_at_format">Déclarée le : %1$s</string>
+    <string name="settings_license_change">Changer de licence</string>
+
+    <string name="settings_language_title">Langue</string>
+    <string name="settings_language_body">Réglage propre à l\'application. N\'affecte pas le reste du téléphone. Choisissez « Par défaut du système » pour suivre la langue de l\'appareil.</string>
+    <string name="settings_language_current_format">Actuellement : %1$s</string>
+    <string name="settings_language_change">Changer de langue</string>
+    <string name="settings_language_dialog_title">Choisir la langue</string>
+    <string name="settings_language_system">Par défaut du système</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_arabic">العربية</string>
+    <string name="settings_language_pashto">پښتو</string>
+    <string name="settings_language_kabyle">Taqbaylit</string>
+    <string name="settings_language_chinese">中文</string>
+    <string name="settings_language_japanese">日本語</string>
+    <string name="settings_language_maldivian">ދިވެހި</string>
+    <string name="settings_language_ai_marker">  ·  traduction IA</string>
+
+    <string name="ai_consent_title">Attention — langue traduite par IA</string>
+    <string name="ai_consent_body_format">Les mainteneurs ne parlent PAS %1$s. Les chaînes de cette langue ont été générées par un modèle de traduction automatique et n\'ont pas été revues par un locuteur courant.\n\nNous corrigeons toujours les bugs d\'interface dans cette langue — mise en page, dépassement de texte, rendu de droite à gauche, affichage des glyphes. Nous ne garantissons PAS l\'exactitude linguistique. Les langues avec peu de données d\'entraînement, plusieurs scripts en concurrence, ou de mauvais résultats de retour arrière restent dans l\'avertissement IA car elles dérivent plus facilement.\n\nSi vous lisez %1$s, envoyez vos corrections pour qu\'elles soient promues en traduction vérifiée par un humain.</string>
+    <string name="ai_consent_difficulty_format">Cette langue est aussi un cas difficile pour la traduction automatique actuelle, car son nombre de locuteurs et son corpus numérique public sont relativement faibles.</string>
+    <string name="ai_consent_bilingual_label_format">Afficher %2$s sous chaque libellé en %1$s</string>
+    <string name="ai_consent_bilingual_help_format">Activé, chaque libellé apparaît en %1$s avec la traduction %2$s vérifiée par un humain dessous en plus petit, pour repérer les erreurs en un coup d\'œil.</string>
+    <string name="ai_consent_use_anyway">Utiliser quand même</string>
+    <string name="ai_consent_cancel">Annuler</string>
+    <string name="ai_consent_bilingual_settings_hint">Vous pouvez activer ou désactiver cette option à tout moment dans Réglages → Langue.</string>
+
+    <string name="ai_active_banner_format">Affichage en %1$s — traduction IA, non vérifiée. Touchez Langue pour changer ou activer la vue bilingue.</string>
+    <string name="ai_banner_bilingual_on_button">Afficher la traduction de vérification en parallèle</string>
+    <string name="ai_banner_bilingual_off_button">Masquer la traduction de vérification</string>
+
+    <string name="settings_region_title">Région</string>
+    <string name="settings_region_body">Utilisée uniquement sur cet appareil, uniquement pour griser les étiquettes d\'alerte que votre opérateur a signalées comme légalement restreintes chez vous. Votre région n\'est jamais partagée avec l\'opérateur. Choisissez « Par défaut système » pour suivre le pays du téléphone, « Global » pour désactiver complètement le grisage, ou un pays précis.</string>
+    <string name="settings_region_current_system_format">Actuellement : Par défaut système (%1$s)</string>
+    <string name="settings_region_current_explicit_format">Actuellement : %1$s</string>
+    <string name="settings_region_change">Changer de région</string>
+    <string name="settings_region_dialog_title">Choisir la région</string>
+    <string name="settings_region_dialog_close">Fermer</string>
+    <string name="settings_region_system">Par défaut système</string>
+    <string name="settings_region_global">Global — ne griser aucune étiquette</string>
+    <string name="settings_region_global_sublabel">Afficher chaque étiquette à pleine opacité, quelles que soient les restrictions de l\'opérateur.</string>
+    <string name="settings_region_declared_heading">Régions restreintes déclarées par votre opérateur</string>
+
+    <string name="settings_bilingual_toggle_title">Vue bilingue (langue IA)</string>
+    <string name="settings_bilingual_toggle_body_format">Affiche chaque libellé en %1$s avec %2$s dessous pour vérification.</string>
+    <string name="settings_footer">Ce téléphone surveille une boîte configurée. Les éléments urgents sonnent ; les éléments calmes restent en notifications ordinaires.</string>
+
+    <string name="welcome_language_step_title">Choisissez votre langue</string>
+    <string name="welcome_language_step_body">Choisissez la langue d\'affichage de l\'application. La licence présentée à l\'écran suivant, ainsi que le reste de l\'application, s\'afficheront dans cette langue.\n\nSeule la version anglaise de la licence a valeur juridique. Sur tout écran de licence, vous pouvez basculer entre les onglets pour afficher le texte anglais à côté de la traduction.</string>
+    <string name="welcome_language_continue">Continuer</string>
+    <string name="welcome_platform_local_name">Signal Desk</string>
+    <string name="welcome_platform_logo" translatable="false">Signal Desk</string>
+
+    <string name="license_tab_english_label">Anglais</string>
+    <string name="license_tab_english_caption">Juridiquement contraignant</string>
+    <string name="license_tab_local_caption">Référence uniquement</string>
+    <string name="license_tab_fallback_caption_format">Référence uniquement — affichée en %1$s</string>
+    <string name="license_ai_banner_title">Traduction par IA — sans valeur juridique</string>
+    <string name="license_ai_banner_body_format">Cette traduction a été produite par un modèle de traduction automatique et n\'a pas été relue par un locuteur natif. Elle est fournie à titre d\'aide à la compréhension uniquement. Seule la version anglaise, présentée dans l\'autre onglet, a valeur juridique.\n\nAvis de la FSF : il s\'agit d\'une traduction non officielle de %1$s en %2$s. Elle n\'a pas été publiée par la Free Software Foundation et n\'énonce pas juridiquement les conditions de distribution ; seul le texte anglais original le fait.</string>
+    <string name="license_no_translation_title">Aucune traduction disponible</string>
+    <string name="license_no_translation_body_format">Cette licence n\'a pas encore été traduite en %1$s. La version anglaise, présentée dans l\'autre onglet, est le texte ayant valeur juridique.</string>
+    <string name="license_fallback_offered_format">Une traduction de référence est disponible en %1$s. Touchez pour l\'afficher.</string>
+    <string name="license_view_english">Afficher la version anglaise (juridiquement contraignante)</string>
+    <string name="license_view_fallback_format">Afficher la traduction de référence en %1$s</string>
+    <string name="license_description_agpl">La Licence publique générale GNU Affero est une licence libre à copyleft. Vous pouvez utiliser, étudier, partager et modifier ce logiciel. Si vous le distribuez, ou si vous exécutez une version modifiée sur un serveur réseau dont d\'autres personnes se servent, vous devez offrir à ces utilisateurs le code source correspondant sous la même licence. Le logiciel est fourni sans garantie. Les conditions complètes figurent dans le texte anglais de l\'autre onglet, seule version juridiquement contraignante.</string>
+    <string name="license_description_polyform">La licence PolyForm Small Business autorise les petites entreprises à utiliser, modifier et distribuer ce logiciel à toute fin autorisée. Votre entreprise est éligible si elle compte moins de 100 employés et prestataires et réalise moins d\'un million de dollars américains de chiffre d\'affaires annuel (référence de 2019, ajustée pour l\'inflation). Les organisations plus grandes ont besoin d\'une licence commerciale distincte. Le logiciel est fourni en l\'état, sans garantie. Les conditions complètes figurent dans le texte anglais de l\'autre onglet, seule version juridiquement contraignante.</string>
+
+    <!-- ===== Écran d'accueil / sélection de licence ===== -->
+    <string name="welcome_intro">Cette application est sous double licence. Choisissez celle sous laquelle vous exploiterez le déploiement de cet appareil. Ce choix ne change rien au comportement technique — la même application fonctionne de la même façon sous l\'une ou l\'autre licence. Il s\'agit d\'un enregistrement des conditions juridiques que vous acceptez.</string>
+    <string name="welcome_change_hint">Vous pouvez le changer à tout moment via Paramètres &gt; Licence.</string>
+    <string name="welcome_tab_unavailable">(indisponible)</string>
+    <string name="welcome_agpl_title">AGPL-3.0-or-later</string>
+    <string name="welcome_agpl_short">AGPL-3.0+</string>
+    <string name="welcome_agpl_bestfit">Convient à : ceux qui publieront le code source de toute façon — usage personnel, développeur aligné sur le libre, déploiement public.</string>
+    <string name="welcome_polyform_title">PolyForm Small Business 1.0.0</string>
+    <string name="welcome_polyform_short">PolyForm SB</string>
+    <string name="welcome_polyform_bestfit">Convient à : petite entreprise commerciale intégrant cette application dans un produit propriétaire sans obligations copyleft.</string>
+    <string name="welcome_agpl_full_title">AGPL-3.0-or-later (texte intégral)</string>
+    <string name="welcome_polyform_full_title">PolyForm Small Business 1.0.0 (texte intégral)</string>
+    <string name="welcome_card_not_an_option">NON DISPONIBLE sur cette version</string>
+    <string name="welcome_card_currently_selected">Actuellement sélectionnée</string>
+    <string name="welcome_card_read_full">Lire le texte intégral</string>
+    <string name="welcome_card_pick">Choisir celle-ci</string>
+    <string name="welcome_card_reconfirm">Reconfirmer</string>
+    <string name="welcome_card_read_full_info">Lire le texte intégral (informatif)</string>
+    <string name="welcome_card_cannot_select">Non sélectionnable sur cette version. Passez à l\'onglet AGPL-3.0+ pour déclarer votre licence.</string>
+    <string name="welcome_close">Fermer</string>
+    <string name="welcome_asset_load_error_format">Impossible de charger %1$s : %2$s</string>
+
+    <string name="welcome_fdroid_title">Version F-Droid détectée.</string>
+    <string name="welcome_fdroid_technical_label">Raison technique</string>
+    <string name="welcome_fdroid_technical_body">F-Droid compile cette application depuis les sources via son pipeline de build reproductible, qui fixe l\'étiquette de licence du binaire à AGPL-3.0-or-later. Aucun binaire sous PolyForm n\'existe dans cette chaîne de distribution — le sélecteur est grisé car aucun artefact de ce type n\'existe à ce chemin d\'installation.</string>
+    <string name="welcome_fdroid_policy_label">Raison politique</string>
+    <string name="welcome_fdroid_policy_body">F-Droid ne distribue que des applications utilisant une licence open source reconnue — approuvée par l\'Open Source Initiative (OSI) ou la Free Software Foundation (FSF). PolyForm Small Business 1.0.0 n\'y figure pas, car elle restreint l\'usage aux petites entreprises (revenu jusqu\'à 1 M USD par an, jusqu\'à 100 employés). Ce type de restriction par taille entre en conflit avec les règles de l\'open source qui exigent qu\'une licence soit utilisable par n\'importe qui, dans tout domaine, à toute échelle. F-Droid refuserait de publier une version PolyForm uniquement ; le double régime de licence est ce qui rend la distribution F-Droid possible.</string>
+    <string name="welcome_fdroid_action_label">Action</string>
+    <string name="welcome_fdroid_action_body">Pour adopter les conditions PolyForm, installez depuis la page GitHub Releases du projet ou compilez depuis les sources — ces canaux de distribution ne sont pas soumis à la politique FOSS uniquement de F-Droid.</string>
+
+    <string name="welcome_agpl_summary">Une licence open source forte. Quiconque utilise ce logiciel doit le garder ainsi : tout le code source reste public.\n\nSi vous distribuez l\'application — ou tout ce qui est construit à partir de son code — vous devez fournir aux utilisateurs le code source complet sous les mêmes conditions AGPL-3.0+.\n\nClause sur les modifications : cette règle couvre TOUTE modification du code. Corriger un bug, ajouter une fonctionnalité, changer la sonnerie d\'alarme, brancher une source de signal personnalisée, dériver le projet pour un déploiement interne — toutes ces modifications sont des œuvres dérivées et doivent être publiées avec l\'original sous les mêmes conditions AGPL. Vous ne pouvez pas distribuer une version modifiée à code fermé.\n\nClause d\'accès serveur (la spécificité AGPL) : la règle couvre aussi les utilisateurs qui ne communiquent avec l\'application que via le réseau. Si vous exécutez ce code — ou toute version modifiée — dans le cadre d\'un serveur, d\'un relais push, ou de tout service en ligne, chaque personne qui se connecte à ce service a droit au code source, y compris vos modifications. Pas seulement les personnes recevant un binaire ou un APK.\n\nMême règle pour les binaires, conteneurs, et APK. Vous ne pouvez pas ajouter de restrictions commerciales par-dessus l\'AGPL.</string>
+    <string name="welcome_polyform_summary">Une licence adaptée aux petites entreprises. Vous pouvez utiliser, modifier et intégrer ce logiciel dans vos propres produits — y compris à code fermé — sans partager vos modifications, TANT QUE votre usage est éligible :\n\n  - Petite entreprise : moins de 100 employés ET moins de 1 M USD de revenu annuel (les filiales comptent dans les deux plafonds ; les associations à but non lucratif sont exemptées du plafond de revenu)\n  - Usage personnel / loisir / recherche / non commercial\n\nPas d\'obligation d\'accès serveur. Vous pouvez héberger un service basé sur ce code sans fournir le code source à ses utilisateurs.\n\nSi vous dépassez les plafonds de taille, vous devez basculer en AGPL.</string>
+
+    <!-- ===== Écran d'alarme ===== -->
+    <string name="alarm_locked_heading">🔒 VERROUILLÉ</string>
+    <string name="alarm_locked_body">La voie sirène est active. Déverrouillez pour voir l\'élément et les actions disponibles.</string>
+    <string name="alarm_unlock_to_view_act">Déverrouiller pour inspecter</string>
+    <string name="alarm_locked_footer">Les boutons d\'action restent derrière le verrouillage de l\'écran.</string>
+    <string name="alarm_unlock_required">🔒 Déverrouillage requis pour acquitter</string>
+    <string name="alarm_acknowledge_no_callback">Acquitter (sans rappel)</string>
+    <string name="alarm_stop_action">Arrêter l\'alarme</string>
+    <string name="alarm_regulated_action_unavailable">Les actions ne sont pas disponibles dans votre région.</string>
+    <string name="alarm_regulated_action_retry_without_vpn">Désactivez les VPN ou les proxys, puis réessayez cette action.</string>
+
+    <!-- ===== Vérification de disponibilité régionale ===== -->
+    <string name="jurisdiction_setup_title">Attestation juridictionnelle et de l\'appareil</string>
+    <string name="jurisdiction_setup_body">Pour utiliser cette fonction, l\'application doit effectuer une attestation de l\'appareil afin de vérifier la compatibilité régionale du service.\n\nCe que cela signifie : votre téléphone effectue une vérification rapide et privée pour confirmer que cette fonction est disponible dans votre zone actuelle. Il s\'agit d\'un processus local : vos données de localisation restent sur votre téléphone et ne sont jamais envoyées à nos serveurs ni à des tiers.\n\nCette vérification est effectuée de façon transitoire sur l\'appareil. Un identifiant cryptographique (HMAC) sera stocké dans votre Android Keystore pour mémoriser cette attestation localement.\n\nSi vous choisissez de ne pas continuer : vous pouvez utiliser normalement toutes les autres parties de l\'application. Cette vérification est uniquement nécessaire pour déverrouiller cette fonction précise.\n\nSouhaitez-vous continuer ?</string>
+    <string name="jurisdiction_setup_network_notice">Cette vérification peut contacter un service public de localisation réseau afin de confirmer votre région réseau actuelle.</string>
+    <string name="jurisdiction_setup_privacy">Elle n\'envoie pas à votre opérateur le pays de votre SIM, votre langue, votre fuseau horaire, les détails de votre appareil, le résultat, ni la raison.</string>
+    <string name="jurisdiction_setup_proxy_warning">Veuillez désactiver les VPN, les proxys SOCKS ou les VPN configurés sur votre routeur avant de continuer. Si l\'application ne peut pas confirmer la disponibilité, la fonction restera masquée jusqu\'à ce que vous réessayiez.</string>
+    <string name="jurisdiction_setup_run_check">Oui, continuer</string>
+    <string name="jurisdiction_setup_not_now">Non, revenir</string>
+
+    <!-- ===== Scanner QR ===== -->
+    <string name="qr_cancel">Annuler</string>
+    <string name="qr_aim_hint">Pointez la caméra vers le QR d\'appairage de votre opérateur.</string>
+    <string name="qr_no_permission">L\'autorisation caméra est requise pour scanner le QR.</string>
+    <string name="qr_grant">Autoriser l\'accès caméra</string>
+
+    <!-- ===== Canaux de notification ===== -->
+    <string name="channel_alarm_name">Signal Desk - sirène</string>
+    <string name="channel_alarm_desc">Éléments urgents avec son et affichage plein écran.</string>
+    <string name="channel_milestone_name">Signal Desk - points</string>
+    <string name="channel_milestone_desc">Marqueurs de progression et remises réussies.</string>
+    <string name="channel_outage_name">Signal Desk - disponibilité</string>
+    <string name="channel_security_name">Signal Desk - garde-fou</string>
+    <string name="channel_info_name">Signal Desk - notes</string>
+    <string name="channel_other_name">Signal Desk - non classé</string>
+    <string name="channel_generic_desc_format">%1$s (voie calme ; les éléments urgents utilisent la voie sirène).</string>
+    <string name="public_alarm_title">Sirène active</string>
+    <string name="public_alarm_text">Déverrouillez pour voir les détails</string>
+</resources>

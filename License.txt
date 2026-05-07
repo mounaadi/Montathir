@@ -1,0 +1,47 @@
+Montathir Android License Inventory
+===================================
+
+Project license
+---------------
+
+Montathir Android is licensed under:
+
+- AGPL-3.0-or-later
+- PolyForm-Small-Business-1.0.0
+
+The full AGPL-3.0-or-later text is in LICENSE.
+The full PolyForm Small Business License 1.0.0 text is in
+LICENSE-POLYFORM-SMALL-BUSINESS.md.
+
+Project contributors
+--------------------
+
+- The Montathir project contributors
+  License: AGPL-3.0-or-later OR PolyForm-Small-Business-1.0.0
+
+Bundled third-party assets
+--------------------------
+
+- IBM Plex Sans and IBM Plex Sans Arabic font files
+  Contributor: IBM Corp.
+  License: SIL Open Font License 1.1
+  Files:
+    - app/src/main/res/font/ibm_plex_sans_regular.ttf
+    - app/src/main/res/font/ibm_plex_sans_bold.ttf
+    - app/src/main/res/font/ibm_plex_sans_arabic_regular.ttf
+    - app/src/main/res/font/ibm_plex_sans_arabic_bold.ttf
+
+- IP2Location LITE DB1
+  Contributor: Hexasoft Development Sdn. Bhd.
+  License: Creative Commons Attribution-ShareAlike 4.0 International
+  Files:
+    - third_party/ip2location/IP2LOCATION-LITE-DB1.CSV
+    - third_party/ip2location/IP2LOCATION-LITE-DB1.CSV.ZIP
+
+Dependency licenses
+-------------------
+
+Android, Kotlin, AndroidX, Compose, CameraX, ZXing, UnifiedPush,
+Robolectric, Mockito, and other build/runtime/test dependencies are
+declared in Gradle files. Their licenses are governed by their upstream
+packages and metadata.

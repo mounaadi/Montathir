@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Signal Desk</string>
+    <string name="welcome_activity_title">اختر الشروط</string>
+    <string name="qr_scanner_activity_title">قراءة QR الإعداد</string>
+    <string name="relay_security_channel_name">تنبيهات سلامة الصندوق</string>
+    <string name="relay_security_channel_desc">تحذيرات محلية عندما يستلم الصندوق بيانات لا يستطيع هذا الجهاز توثيقها.</string>
+    <string name="relay_security_notification_title">رُفضت بيانات واردة</string>
+    <string name="relay_security_notification_text">فشل عنصر وارد في التحقق المحلي.</string>
+    <string name="relay_security_notification_big_text">تعذر على هذا الجهاز التحقق من عنصر وارد. بدّل عنوان الصندوق وأصدر ملف إعداد جديدًا.</string>
+    <string name="relay_security_status">تحذير: رُفضت بيانات واردة.</string>
+
+    <!-- ===== شاشة الإعدادات ===== -->
+    <string name="settings_paired_status">✓ مرتبط</string>
+    <string name="settings_label_format">اسم المكتب: %1$s</string>
+    <string name="settings_label_none">(لا شيء)</string>
+    <string name="settings_push_url_format">عنوان الصندوق: %1$s</string>
+    <string name="settings_unpair_button">إزالة الرابط والمفاتيح المحلية</string>
+    <string name="settings_unpaired">أزيل الرابط.</string>
+    <string name="settings_pair_intro">حمّل هذا الهاتف عبر QR إعداد أو ملف تسليم. كلا المسارين يثبتان نفس حزمة الوصول؛ استخدم ما حصلت عليه.</string>
+    <string name="settings_pair_qr_ok">تم تحميل QR ✓</string>
+    <string name="settings_pair_qr_failed_format">فشل تحميل QR: %1$s</string>
+    <string name="settings_pair_qr_cancelled">أُغلق قارئ QR</string>
+    <string name="settings_pair_option1_title">إدخال بالكاميرا</string>
+    <string name="settings_pair_option1_body">استخدمه عندما يكون رمز الإعداد على شاشة أخرى. الكاميرا تقرأ الرمز فقط؛ لا تُحفظ الصور ولا تُرسل.</string>
+    <string name="settings_pair_scan_button">قراءة QR</string>
+    <string name="settings_or">  أو  </string>
+    <string name="settings_pair_option2_title">إدخال ملف</string>
+    <string name="settings_pair_option2_body">استخدمه مع ملف إعداد محلي. يفتحه Android مرة واحدة من منتقي المستندات؛ لا ينسخ التطبيق الملف المستورد داخله.</string>
+    <string name="settings_pair_button">فتح ملف الإعداد</string>
+    <string name="settings_paired_ok">الرابط جاهز ✓</string>
+    <string name="settings_pair_failed_format">فشل الإعداد: %1$s</string>
+
+    <string name="settings_push_section_title">مسار الوصول</string>
+    <string name="settings_push_section_intro">اختر الصندوق الوحيد الذي سيراقبه هذا الهاتف. تبديل المسار يغير طريقة وصول العناصر فقط؛ سلوك الإنذار يبقى كما هو.</string>
+    <string name="settings_push_optionA_title">صندوق مدمج</string>
+    <string name="settings_push_optionA_body">يبقي الهاتف تدفق ntfy الخاص به مفتوحًا في الخلفية. لا حاجة لتطبيق مرافق.</string>
+    <string name="settings_push_optionB_title">مزود الهاتف</string>
+    <string name="settings_push_optionB_body">استخدم مزود UnifiedPush المثبت على هذا الهاتف. يمنح الجهاز عنوانًا تمرره للمرسل. هذا المسار يتجنب Google Play Services و Firebase.</string>
+    <string name="settings_push_channel_blocked">مسار الوصول هذا غير متاح للمنطقة الحالية.</string>
+    <string name="settings_push_channel_retry_without_vpn">أوقف VPN أو الوكلاء، ثم جرّب هذا المسار مرة أخرى.</string>
+    <string name="settings_push_attestation_hash_title">إثبات المنطقة المحلي</string>
+    <string name="settings_push_attestation_hardware_format">تم توليده عبر Android Keystore مع تخزين مفتاح مدعوم بالعتاد: %1$s.</string>
+    <string name="settings_push_attestation_software_format">تم توليده عبر Android Keystore، لكن هذا الجهاز يبلّغ عن تخزين مفتاح برمجي: %1$s.</string>
+    <string name="settings_push_attestation_hmac_valid">تم التحقق من HMAC محليًا.</string>
+    <string name="settings_push_attestation_hmac_invalid">فشل التحقق من HMAC.</string>
+    <string name="settings_push_attestation_unavailable">لم يُرجع هذا الجهاز HMAC لإثبات الاختصاص المحلي.</string>
+    <string name="settings_push_verified_title">✓ نجح الفحص</string>
+    <string name="settings_push_verified_body">عاد عنصر الفحص عبر المزود المحدد.</string>
+    <string name="settings_push_verifying_title">جارٍ الفحص...</string>
+    <string name="settings_push_verifying_body">أُرسل عنصر فحص. بانتظار عودته إلى هذا الهاتف.</string>
+    <string name="settings_push_unverified_title">غير مفحوص</string>
+    <string name="settings_push_unverified_body">العنوان موجود، لكن هذا الهاتف لم ير فحص عودة بعد. جرّب الفحص مرة أخرى أو اختر مزودًا آخر.</string>
+    <string name="settings_push_distributor_format">المزود: %1$s</string>
+    <string name="settings_push_endpoint_label">عنوان الجهاز للمشاركة:</string>
+    <string name="settings_push_copy_url">نسخ العنوان</string>
+    <string name="settings_push_clipboard_label">عنوان الجهاز</string>
+    <string name="settings_push_url_copied">نُسخ عنوان الجهاز.</string>
+    <string name="settings_push_retest">فحص مرة أخرى</string>
+    <string name="settings_push_retest_fired">أُرسل الفحص. راقب هذه البطاقة للنتيجة.</string>
+    <string name="settings_push_change">تبديل</string>
+    <string name="settings_push_unregister">نسيان</string>
+    <string name="settings_push_unregistered">أزيل رابط المزود.</string>
+    <string name="settings_push_pick_distributor">اختر مزودًا</string>
+    <string name="settings_push_no_distributor">لا يوجد مزود UnifiedPush مثبت. أضف Sunup أو NextPush أو ntfy مع دعم UP أو مزودًا آخر.</string>
+    <string name="settings_push_registration_requested_format">طُلب عنوان من %1$s. سيظهر هنا قريبًا.</string>
+    <string name="settings_push_switching_format">جارٍ الانتقال إلى %1$s. سيظهر عنوان جهاز جديد هنا قريبًا.</string>
+
+    <string name="settings_notification_categories_title">مسارات إشعار النظام</string>
+    <string name="settings_notification_categories_body">افتح تحكم Android لمسارات الصفارة والتوفر والأمان ونقاط العبور والملاحظات والاحتياط.</string>
+    <string name="settings_notification_categories_open">فتح تحكم النظام</string>
+    <string name="settings_notification_categories_unavailable">تعذّر فتح إعدادات إشعارات Android على هذا الجهاز.</string>
+    <string name="settings_internal_channels_title">مسارات محلية</string>
+    <string name="settings_internal_channels_body">شغّل أو أوقف المسارات الهادئة. مسار الصفارة يبقى مفتوحًا دائمًا كي تخترق العناصر العاجلة.</string>
+    <string name="settings_internal_channels_enabled_count_format">%1$d من %2$d مسارات مفتوحة</string>
+    <string name="settings_internal_channels_search">العثور على مسارات</string>
+    <string name="settings_internal_channels_dialog_title">باحث المسارات</string>
+    <string name="settings_internal_channels_search_label">ابحث باسم المسار أو دوره</string>
+    <string name="settings_internal_channels_no_results">لا يوجد مسار مطابق.</string>
+    <string name="settings_internal_channels_group_critical">مراجعة فورية</string>
+    <string name="settings_internal_channels_group_updates">تدفق عادي</string>
+    <string name="settings_internal_channels_group_fallback">غير مصنف</string>
+    <string name="settings_internal_channels_alarm_required_title">مسار الصفارة</string>
+    <string name="settings_internal_channels_alarm_required_body">مفتوح دائمًا. العناصر العاجلة ترن وتفتح شاشة الإنذار.</string>
+    <string name="settings_internal_channel_status_format">%1$s الآن %2$s.</string>
+    <string name="settings_internal_channel_on">مفعّل</string>
+    <string name="settings_internal_channel_off">متوقف</string>
+    <string name="internal_channel_milestone_label">نقاط عبور</string>
+    <string name="internal_channel_outage_label">توفر</string>
+    <string name="internal_channel_security_label">حاجز أمان</string>
+    <string name="internal_channel_info_label">ملاحظات</string>
+    <string name="internal_channel_other_label">غير مصنف</string>
+    <string name="internal_channel_outage_desc">فجوات الخدمة والتوقف وتغيرات الوصول.</string>
+    <string name="internal_channel_security_desc">إشعارات السلامة والوصول والنزاهة.</string>
+    <string name="internal_channel_info_desc">ملاحظات حالة منخفضة الضغط.</string>
+    <string name="internal_channel_other_desc">عناصر لا تناسب أي مسار آخر.</string>
+
+    <string name="settings_hideonlock_title">إخفاء تفاصيل الإنذار على شاشة القفل</string>
+    <string name="settings_hideonlock_body">عند التفعيل، يُخفى الموضوع والملخص حتى تفتح الهاتف. يستمر الإنذار في الرنين؛ يُحجب النص الوصفي فقط. أزرار الإجراءات (الإقرار / التأجيل / المخصصة) تتطلب دائمًا فتح القفل بصرف النظر عن هذا الخيار.</string>
+    <string name="settings_hideonlock_on_status">تم إخفاء تفاصيل الإنذار على شاشة القفل.</string>
+    <string name="settings_hideonlock_off_status">تم إظهار تفاصيل الإنذار على شاشة القفل.</string>
+
+    <string name="settings_theme_title">السمة</string>
+    <string name="settings_theme_body">اختر مظهر التطبيق. يستخدم وضع OLED أسطحًا سوداء نقية مع لمسات سايبر-نوار عالية التباين.</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_theme_oled">OLED</string>
+    <string name="settings_theme_updated_format">تم تغيير السمة إلى %1$s.</string>
+
+    <string name="settings_fullscreen_title">الاستحواذ على الشاشة حتى عندما يكون الهاتف مفتوحًا</string>
+    <string name="settings_fullscreen_body">عند التفعيل، يفتح أي تنبيه من فئة الإنذار شاشة الإنذار كاملةً فورًا، حتى أثناء استخدامك للهاتف. عند الإيقاف (الوضع الافتراضي)، يعرض أندرويد شريطًا علويًا فقط، ولا يفتح ملء الشاشة إلا عندما يكون الهاتف مقفلًا. فعّل هذا للتنبيهات الطبية أو نوبات الاستدعاء التي لا يجوز تفويتها.</string>
+    <string name="settings_fullscreen_on_status">تم تفعيل الاستحواذ على الشاشة حتى عند فتح الهاتف.</string>
+    <string name="settings_fullscreen_off_status">شريط علوي فقط عند فتح الهاتف؛ ملء الشاشة عند القفل.</string>
+
+    <string name="settings_alarm_sound_title">صوت الإنذار</string>
+    <string name="settings_alarm_sound_body">يُشغَّل عند رنين الإنذار على هذا الجهاز. يُختار من نغمات الإنذار الخاصة بالنظام.</string>
+    <string name="settings_alarm_sound_current_format">حاليًا: %1$s</string>
+    <string name="settings_alarm_sound_change">تغيير صوت الإنذار</string>
+    <string name="settings_alarm_sound_picker_title">اختر صوت الإنذار</string>
+    <string name="settings_alarm_sound_updated">تم تحديث صوت الإنذار.</string>
+    <string name="settings_alarm_sound_reset">إعادة تعيين</string>
+    <string name="settings_alarm_sound_reverted">تمت العودة إلى نغمة الإنذار الافتراضية للنظام.</string>
+    <string name="settings_alarm_sound_default">نغمة الإنذار الافتراضية للنظام</string>
+    <string name="settings_alarm_sound_unknown">نغمة إنذار غير معروفة</string>
+    <string name="settings_alarm_sound_custom">نغمة إنذار مخصصة</string>
+
+    <string name="settings_license_title">الترخيص</string>
+    <string name="settings_license_current_format">المُعلَن حاليًا: %1$s</string>
+    <string name="settings_license_none">(غير مُعلَن)</string>
+    <string name="settings_license_declared_at_format">تاريخ الإعلان: %1$s</string>
+    <string name="settings_license_change">تغيير الترخيص</string>
+
+    <string name="settings_language_title">اللغة</string>
+    <string name="settings_language_body">إعداد خاص بالتطبيق فقط. لا يؤثر على بقية الهاتف. اختر «افتراضي النظام» لاتباع لغة الجهاز.</string>
+    <string name="settings_language_current_format">حاليًا: %1$s</string>
+    <string name="settings_language_change">تغيير اللغة</string>
+    <string name="settings_language_dialog_title">اختر اللغة</string>
+    <string name="settings_language_system">افتراضي النظام</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_arabic">العربية</string>
+    <string name="settings_language_pashto">پښتو</string>
+    <string name="settings_language_kabyle">Taqbaylit</string>
+    <string name="settings_language_chinese">中文</string>
+    <string name="settings_language_japanese">日本語</string>
+    <string name="settings_language_maldivian">ދިވެހި</string>
+    <string name="settings_language_ai_marker">  ·  ترجمة بالذكاء الاصطناعي</string>
+
+    <string name="ai_consent_title">انتباه — لغة مترجمة بالذكاء الاصطناعي</string>
+    <string name="ai_consent_body_format">المشرفون لا يتحدّثون %1$s. تم توليد سلاسل هذه اللغة بنموذج ترجمة آلية ولم يراجعها متحدّث متمكّن.\n\nنواصل إصلاح أخطاء الواجهة بهذه اللغة — التخطيط، تجاوز النص، عرض من اليمين لليسار، وعرض الرموز. لا نضمن الصحة اللغوية لأي سلسلة. اللغات التي لديها بيانات تدريب قليلة، أو أكثر من كتابة متنافسة، أو نتائج ترجمة عكسية سيئة تبقى ضمن تحذير الذكاء الاصطناعي لأنها أكثر عرضة للانحراف.\n\nإن كنت تقرأ %1$s، أرسل تصحيحاتك لتُرقّى إلى ترجمة موثّقة بشريًا.</string>
+    <string name="ai_consent_difficulty_format">هذه اللغة أيضًا حالة صعبة على الترجمة الآلية الحالية، لأن عدد المتحدثين بها ومدونتها الرقمية العامة صغيران نسبيًا.</string>
+    <string name="ai_consent_bilingual_label_format">عرض %2$s تحت كل تسمية بـ %1$s</string>
+    <string name="ai_consent_bilingual_help_format">عند التفعيل، تظهر كل تسمية بـ %1$s مع الترجمة %2$s الموثّقة بشريًا تحتها بخط أصغر، لرصد الأخطاء بسرعة.</string>
+    <string name="ai_consent_use_anyway">استخدام رغم ذلك</string>
+    <string name="ai_consent_cancel">إلغاء</string>
+    <string name="ai_consent_bilingual_settings_hint">يمكنك تشغيل هذا الخيار أو إيقافه في أيّ وقت من الإعدادات ← اللغة.</string>
+
+    <string name="ai_active_banner_format">العرض بـ %1$s — ترجمة بالذكاء الاصطناعي وغير موثّقة. اضغط اللغة للتغيير أو لتفعيل العرض ثنائي اللغة.</string>
+    <string name="ai_banner_bilingual_on_button">عرض ترجمة التحقق إلى جانب النص</string>
+    <string name="ai_banner_bilingual_off_button">إخفاء ترجمة التحقق</string>
+
+    <string name="welcome_language_step_title">اختر لغتك</string>
+    <string name="welcome_language_step_body">اختر اللغة التي تريد استخدام التطبيق بها. سيُعرَض نصُّ الرخصة في الشاشة التالية، وسائرُ واجهة التطبيق، بهذه اللغة.\n\nالنسخة الإنجليزية وحدها هي الملزِمة قانونياً. في أيّ شاشة عرض للرخصة، يمكنك التنقّل بين علامتَي التبويب لقراءة النص الإنجليزي إلى جانب الترجمة.</string>
+    <string name="welcome_language_continue">متابعة</string>
+    <string name="welcome_platform_local_name">Signal Desk</string>
+    <string name="welcome_platform_logo" translatable="false">Signal Desk</string>
+
+    <string name="license_tab_english_label">الإنجليزية</string>
+    <string name="license_tab_english_caption">ملزِمة قانونياً</string>
+    <string name="license_tab_local_caption">للإشارة فقط</string>
+    <string name="license_tab_fallback_caption_format">للإشارة فقط — معروضة بـ %1$s</string>
+    <string name="license_ai_banner_title">ترجمة آلية — غير ملزِمة قانونياً</string>
+    <string name="license_ai_banner_body_format">أُنتِجت هذه الترجمة بواسطة نموذج ترجمة آلية، ولم يراجعها متحدّث أصلي. تُقدَّم للمساعدة على الفهم فقط؛ النسخةُ الإنجليزية في علامة التبويب الأخرى هي النصّ الوحيد ذو القوّة القانونية.\n\nتنبيه مؤسسة البرمجيات الحرة: هذه ترجمة غير رسمية لـ %1$s إلى %2$s. لم تنشرها مؤسسة البرمجيات الحرة، ولا تُحدِّد شروط التوزيع قانونياً؛ النصُّ الإنجليزي الأصلي وحده يقوم بذلك.</string>
+    <string name="license_no_translation_title">لا تتوفّر ترجمة</string>
+    <string name="license_no_translation_body_format">لم تُترجَم هذه الرخصة إلى %1$s بعد. النسخةُ الإنجليزية في علامة التبويب الأخرى هي النصّ ذو القوّة القانونية.</string>
+    <string name="license_fallback_offered_format">تتوفّر ترجمة مرجعية بـ %1$s. اضغط لعرضها.</string>
+    <string name="license_view_english">عرض النص الإنجليزي (ملزِم قانونياً)</string>
+    <string name="license_view_fallback_format">عرض الترجمة المرجعية بـ %1$s</string>
+    <string name="license_description_agpl">رخصة GNU أفيرو العمومية هي رخصة حرة من نوع «الحقوق المتروكة». يحقّ لك استخدام هذا البرنامج ودراسته ومشاركته وتعديله. إذا وزّعته، أو شغّلت نسخة معدَّلة منه على خادم شبكي يستخدمه آخرون، فعليك أن تتيح لهؤلاء المستخدمين الشيفرة المصدرية المقابلة بموجب الرخصة نفسها. يُقدَّم البرنامج دون أيّ ضمان. تَرِد الشروط الكاملة في النص الإنجليزي في علامة التبويب الأخرى، وهو وحده النصُّ ذو القوّة القانونية.</string>
+    <string name="license_description_polyform">رخصة PolyForm للأعمال الصغيرة تتيح للمؤسّسات الصغيرة استخدام هذا البرنامج وتعديله وتوزيعه لأيّ غرض مسموح به. تستوفي شركتُك الشروطَ إذا كان لديها أقلّ من 100 موظَّف ومتعاقد وأقلّ من مليون دولار أمريكي عائداتٍ سنويةً (الأساس عام 2019، معدَّلًا حسب التضخّم). أمّا المؤسّسات الأكبر فتحتاج إلى رخصة تجارية منفصلة. يُقدَّم البرنامج كما هو، دون ضمان. تَرِد الشروط الكاملة في النص الإنجليزي في علامة التبويب الأخرى، وهو وحده النصُّ ذو القوّة القانونية.</string>
+
+    <string name="settings_region_title">المنطقة</string>
+    <string name="settings_region_body">تُستخدم فقط على هذا الجهاز، فقط لتعتيم وسوم التنبيهات التي صنّفها مشغّلك كمقيّدة قانونياً في منطقتك. لا تتمّ مشاركة منطقتك مع المشغّل أبداً. اختر «افتراضي النظام» لاتباع بلد الهاتف، أو «عالمي» لتعطيل التعتيم كلياً، أو دولة محدّدة.</string>
+    <string name="settings_region_current_system_format">الحالية: افتراضي النظام (%1$s)</string>
+    <string name="settings_region_current_explicit_format">الحالية: %1$s</string>
+    <string name="settings_region_change">تغيير المنطقة</string>
+    <string name="settings_region_dialog_title">اختر المنطقة</string>
+    <string name="settings_region_dialog_close">إغلاق</string>
+    <string name="settings_region_system">افتراضي النظام</string>
+    <string name="settings_region_global">عالمي — لا تعتيم لأيّ وسم</string>
+    <string name="settings_region_global_sublabel">اعرض كلّ وسم بكامل الوضوح، بغضّ النظر عن قيود المشغّل.</string>
+    <string name="settings_region_declared_heading">المناطق المقيّدة التي أعلنها مشغّلك</string>
+
+    <string name="settings_bilingual_toggle_title">العرض ثنائي اللغة (لغة بالذكاء الاصطناعي)</string>
+    <string name="settings_bilingual_toggle_body_format">يعرض كل تسمية بـ %1$s مع %2$s تحتها للتحقق.</string>
+    <string name="settings_footer">يراقب هذا الهاتف صندوقًا مضبوطًا. العناصر العاجلة ترن؛ والعناصر الهادئة تبقى إشعارات عادية.</string>
+
+    <!-- ===== شاشة الترحيب / اختيار الترخيص ===== -->
+    <string name="welcome_intro">هذا التطبيق مزدوج الترخيص. اختر الترخيص الذي ستشغّل به نشر هذا الجهاز. الاختيار لا يغيّر السلوك التقني — التطبيق نفسه يعمل بنفس الطريقة تحت أي من الترخيصين. هو سجلّ للشروط القانونية التي وافقت عليها.</string>
+    <string name="welcome_change_hint">يمكنك تغييره في أي وقت من الإعدادات &gt; الترخيص.</string>
+    <string name="welcome_tab_unavailable">(غير متاح)</string>
+    <string name="welcome_agpl_title">AGPL-3.0-or-later</string>
+    <string name="welcome_agpl_short">AGPL-3.0+</string>
+    <string name="welcome_agpl_bestfit">مناسب لمن ينوي نشر الكود المصدري على أي حال — استعمال شخصي، مطوّر متوافق مع البرمجيات الحرة، نشر عام.</string>
+    <string name="welcome_polyform_title">PolyForm Small Business 1.0.0</string>
+    <string name="welcome_polyform_short">PolyForm SB</string>
+    <string name="welcome_polyform_bestfit">مناسب للمستخدم التجاري الصغير الذي يدمج هذا التطبيق في منتج مغلق المصدر دون التزامات Copyleft.</string>
+    <string name="welcome_agpl_full_title">AGPL-3.0-or-later (النص الكامل)</string>
+    <string name="welcome_polyform_full_title">PolyForm Small Business 1.0.0 (النص الكامل)</string>
+    <string name="welcome_card_not_an_option">غير متاح في هذه النسخة</string>
+    <string name="welcome_card_currently_selected">المختار حاليًا</string>
+    <string name="welcome_card_read_full">قراءة النص الكامل</string>
+    <string name="welcome_card_pick">اختر هذا</string>
+    <string name="welcome_card_reconfirm">إعادة التأكيد</string>
+    <string name="welcome_card_read_full_info">قراءة النص الكامل (للاطلاع)</string>
+    <string name="welcome_card_cannot_select">لا يمكن اختياره في هذه النسخة. انتقل إلى تبويب AGPL-3.0+ لإعلان ترخيصك.</string>
+    <string name="welcome_close">إغلاق</string>
+    <string name="welcome_asset_load_error_format">تعذّر تحميل %1$s: %2$s</string>
+
+    <string name="welcome_fdroid_title">تم اكتشاف نسخة F-Droid.</string>
+    <string name="welcome_fdroid_technical_label">السبب التقني</string>
+    <string name="welcome_fdroid_technical_body">يبني F-Droid هذا التطبيق من المصدر عبر سلسلة بناء قابلة للاستنساخ تثبّت وسم ترخيص الملف التنفيذي على AGPL-3.0-or-later. لا يوجد ملف تنفيذي مرخّص بـ PolyForm في هذه السلسلة — تم تعطيل الخيار لأن لا أثر له في مسار التثبيت هذا.</string>
+    <string name="welcome_fdroid_policy_label">السبب السياسي</string>
+    <string name="welcome_fdroid_policy_body">لا يوزّع F-Droid إلا التطبيقات ذات تراخيص مفتوحة المصدر معترف بها — معتمدة من مبادرة المصدر المفتوح (OSI) أو مؤسسة البرمجيات الحرة (FSF). PolyForm Small Business 1.0.0 ليس ضمنها لأنه يقيّد الاستخدام بالشركات الصغيرة (إيراد حتى مليون دولار سنويًا، حتى 100 موظف). هذا النوع من القيود حسب الحجم يتعارض مع قواعد المصدر المفتوح التي تستلزم استعمال الترخيص من قبل أي طرف، في أي مجال، وأي حجم. سيرفض F-Droid نشر بناء PolyForm فقط؛ نظام الترخيص المزدوج هو ما يجعل التوزيع عبر F-Droid ممكنًا أصلًا.</string>
+    <string name="welcome_fdroid_action_label">الإجراء</string>
+    <string name="welcome_fdroid_action_body">للاشتراك بشروط PolyForm، ثبّت من صفحة GitHub Releases للمشروع أو ابنه من المصدر — هذه القنوات لا تخضع لسياسة F-Droid التي تقتصر على البرمجيات الحرة.</string>
+
+    <string name="welcome_agpl_summary">ترخيص مفتوح المصدر قوي. على كل من يستخدم هذا البرنامج الإبقاء على الأمر كذلك: الكود المصدري الكامل يبقى علنيًا.\n\nإذا وزّعت التطبيق — أو أي شيء بُني من كوده — فعليك أن تقدّم لمستخدميك الكود المصدري الكامل بنفس شروط AGPL-3.0+.\n\nبند التعديلات: تشمل هذه القاعدة أي تعديل تجريه على الكود. إصلاح خطأ، إضافة ميزة، تغيير صوت الإنذار، إضافة مصدر إشارة مخصّص، أو اشتقاق المشروع لنشر داخلي — كلها أعمال مشتقّة ويجب نشرها مع الأصل بنفس شروط AGPL. لا يجوز توزيع نسخة معدّلة مغلقة المصدر.\n\nبند الوصول الخادمي (الفارق الذي يميّز AGPL): تشمل القاعدة أيضًا المستخدمين الذين يتعاملون مع التطبيق عبر الشبكة فقط. إن شغّلت هذا الكود — أو أي نسخة معدّلة — كجزء من خادم أو مرحّل دفع أو أي خدمة على الإنترنت، فلكل من يتصل بهذه الخدمة الحق في الكود المصدري بما فيه تعديلاتك. ليس فقط من يستلم ملفًا تنفيذيًا أو APK.\n\nنفس القاعدة تسري على الملفات التنفيذية والحاويات و APK. لا يمكن إضافة قيود تجارية فوق AGPL.</string>
+    <string name="welcome_polyform_summary">ترخيص ودود للأعمال الصغيرة. يمكنك استخدام هذا البرنامج وتعديله ودمجه في منتجاتك — حتى المغلقة المصدر — دون مشاركة تعديلاتك، طالما يتأهّل استخدامك:\n\n  - عمل صغير: أقل من 100 موظف و أقل من مليون دولار سنويًا (تحسب الفروع ضمن الحدّين؛ المنظمات غير الربحية المعفاة ضريبيًا معفاة من حدّ الإيراد)\n  - استخدام شخصي / هواية / بحث / غير تجاري\n\nلا يوجد شرط للوصول الخادمي. يمكنك استضافة خدمة مبنية على هذا الكود دون تقديم الكود لمستخدميها.\n\nإذا تجاوزت حدود الحجم، يجب الانتقال إلى AGPL.</string>
+
+    <!-- ===== شاشة الإنذار ===== -->
+    <string name="alarm_locked_heading">🔒 مقفل</string>
+    <string name="alarm_locked_body">مسار الصفارة نشط. افتح القفل لرؤية العنصر والإجراءات المتاحة.</string>
+    <string name="alarm_unlock_to_view_act">افتح القفل للفحص</string>
+    <string name="alarm_locked_footer">تبقى أزرار الإجراء خلف قفل الشاشة.</string>
+    <string name="alarm_unlock_required">🔒 يلزم فتح القفل للإقرار</string>
+    <string name="alarm_acknowledge_no_callback">إقرار (بدون رد اتصال)</string>
+    <string name="alarm_stop_action">إيقاف الإنذار</string>
+    <string name="alarm_regulated_action_unavailable">الإجراءات غير متاحة في منطقتك.</string>
+    <string name="alarm_regulated_action_retry_without_vpn">أوقف شبكات VPN أو الوكلاء، ثم جرّب هذا الإجراء مرة أخرى.</string>
+
+    <!-- ===== التحقق من التوفر الإقليمي ===== -->
+    <string name="jurisdiction_setup_title">إثبات الاختصاص والجهاز</string>
+    <string name="jurisdiction_setup_body">لاستخدام هذه الميزة، يجب أن يجري التطبيق إثباتًا للجهاز للتحقق من توافق الخدمة مع منطقتك.\n\nماذا يعني ذلك: سيجري هاتفك تحققًا سريعًا وخاصًا للتأكد من أن هذه الميزة متاحة في منطقتك الحالية. هذه عملية محلية؛ تبقى بيانات موقعك على هاتفك ولا تُرسل أبدًا إلى خوادمنا أو إلى أي طرف ثالث.\n\nيُجرى هذا التحقق مؤقتًا على الجهاز. سيُخزَّن معرّف تشفيري (HMAC) في Android Keystore على جهازك لتذكّر هذا الإثبات محليًا.\n\nإذا اخترت عدم المتابعة: يمكنك الاستمرار في استخدام جميع الأجزاء الأخرى من التطبيق بشكل طبيعي. هذا التحقق مطلوب فقط لفتح هذه الوظيفة المحددة.\n\nهل ترغب في المتابعة؟</string>
+    <string name="jurisdiction_setup_network_notice">قد يتصل هذا التحقق بخدمة عامة لتحديد موقع الشبكة من أجل تأكيد منطقة شبكتك الحالية.</string>
+    <string name="jurisdiction_setup_privacy">لا يرسل إلى مشغّلك بلد شريحة SIM، أو اللغة، أو المنطقة الزمنية، أو تفاصيل الجهاز، أو النتيجة، أو السبب.</string>
+    <string name="jurisdiction_setup_proxy_warning">يرجى إيقاف شبكات VPN، أو وكلاء SOCKS، أو شبكات VPN المهيّأة على موجّهك قبل المتابعة. إذا تعذّر على التطبيق تأكيد التوفر، فستبقى الميزة مخفية حتى تعيد المحاولة.</string>
+    <string name="jurisdiction_setup_run_check">نعم، متابعة</string>
+    <string name="jurisdiction_setup_not_now">لا، رجوع</string>
+
+    <!-- ===== ماسح QR ===== -->
+    <string name="qr_cancel">إلغاء</string>
+    <string name="qr_aim_hint">وجّه الكاميرا إلى رمز الاقتران من المشغّل.</string>
+    <string name="qr_no_permission">يلزم إذن الكاميرا لمسح الرمز.</string>
+    <string name="qr_grant">منح إذن الكاميرا</string>
+
+    <!-- ===== قنوات الإشعارات ===== -->
+    <string name="channel_alarm_name">Signal Desk - صفارة</string>
+    <string name="channel_alarm_desc">عناصر عاجلة مع صوت وعرض ملء الشاشة.</string>
+    <string name="channel_milestone_name">Signal Desk - نقاط</string>
+    <string name="channel_milestone_desc">علامات تقدم وتسليمات ناجحة.</string>
+    <string name="channel_outage_name">Signal Desk - توفر</string>
+    <string name="channel_security_name">Signal Desk - حاجز</string>
+    <string name="channel_info_name">Signal Desk - ملاحظات</string>
+    <string name="channel_other_name">Signal Desk - غير مصنف</string>
+    <string name="channel_generic_desc_format">%1$s (مسار هادئ؛ العناصر العاجلة تستخدم مسار الصفارة).</string>
+    <string name="public_alarm_title">الصفارة نشطة</string>
+    <string name="public_alarm_text">افتح القفل لرؤية التفاصيل</string>
+</resources>

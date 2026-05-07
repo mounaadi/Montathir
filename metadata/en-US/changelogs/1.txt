@@ -1,0 +1,6 @@
+Initial release. Implements Montathir.event/v1 receiver:
+- USAGE_ALARM-channel alarm sound on trigger_alarm=true events
+- HMAC-SHA256 signature verification + replay window + nonce dedup
+- ntfy source adapter (via io.heckel.ntfy.USER_ACTION broadcast)
+- Per-category notification channels for non-alarm events
+- Snooze/Acknowledge buttons POST to operator-defined webhook

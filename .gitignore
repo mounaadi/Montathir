@@ -1,0 +1,16 @@
+.gradle/
+.idea/
+build/
+local.properties
+*.iml
+*.iws
+*.ipr
+captures/
+.cxx/
+.kotlin/
+out/
+release/
+
+# Gradle wrapper jar IS committed (so the repo is reproducible without
+# a system gradle install) — DO NOT add gradle/wrapper/gradle-wrapper.jar
+# to this list.
